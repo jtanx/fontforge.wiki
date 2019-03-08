@@ -12,6 +12,7 @@
     - c_strtod, there's g_ascii_strtod
     - tmpfile on windows is broke
     - mkdir syntax on windows is different
+    - get rid of plugins
    - no gnulib means open/fopen utf-8 support on windows needs to be handled internally
   - does not compile cleanly without pthreads
   - compilation flags are broken, it doesn't compile cleanly with the uthash define disabled, just make uthash mandatory, or switch to glib (why are we using uthash when glib is already used)
